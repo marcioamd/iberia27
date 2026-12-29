@@ -111,7 +111,7 @@ const DIAS=[
  ['alc','','Puerta de Alcalá','','Puerta de Alcalá, Madrid',''],
  ['cib','','Plaza de Cibeles','','Plaza de Cibeles, Madrid',''],
  ['ten','13:30','Almoço no Ten con Ten','Mesa para 5 no Salón, por até 2 horas. Tolerância de 15 min. Sem shorts nem chinelo. Telefone: +34 915 759 254.','Ten con Ten, Calle de Ayala 6, 28001 Madrid','r'],
- ['ser','tarde','Calle de Serrano','Compras no bairro de Salamanca, a poucos passos do restaurante','Calle de Serrano, Madrid',''],
+ ['ser','tarde','Calle de Serrano','Só passeio e vitrines, a poucos passos do restaurante. As compras ficam para a volta, em 10 e 11/01.','Calle de Serrano, Madrid','o'],
  ['cort','tarde','Compras da ceia no El Corte Inglés','Os mercados fecham mais cedo. Peçam as uvas em lata, já descascadas.','El Corte Inglés Callao, Madrid',''],
  ['rev','00:00','Réveillon no apartamento','Badaladas da Puerta del Sol pela TV, no canal La 1. Deixem as malas prontas.','Calle de Fuencarral 9, 28004 Madrid','',2]]}]},
 {d:'01/01',sem:'sexta',cid:'sal',cena:'avila',tit:'Ávila e Salamanca',res:'Primeira estrada do ano, 2h30 de carro',z:1,
@@ -239,23 +239,27 @@ const DIAS=[
  ['bla','','Sinagoga de Santa María la Blanca','','Sinagoga de Santa María la Blanca, Toledo',''],
  ['rey','','San Juan de los Reyes','','Monasterio de San Juan de los Reyes, Toledo',''],
  ['val','17:55','Pôr do sol no Mirador del Valle','A foto clássica da cidade. Ir de táxi.','Mirador del Valle, Toledo','x']]}]},
-{d:'10/01',sem:'domingo',cid:'mad',cena:'madri',tit:'De volta a Madri',res:'Carro devolvido até as 10:00 e chuletón às 13:30',z:1,
+{d:'10/01',sem:'domingo',cid:'mad',cena:'madri',tit:'De volta a Madri, dia de compras',res:'Carro devolvido até as 10:00, chuletón às 13:30 e lojas o resto do dia',z:1,
  sab:'Na Puerta del Sol, uma placa no chão marca o quilômetro zero: é dali que se contam as estradas da Espanha.',
  seg:[{m:'driving',p:[
  ['sto2','08:45','Saída de Toledo','Cerca de 1h de estrada. Encher o tanque se o contrato pedir.','Eurostars Palacio Buenavista Toledo',''],
  ['dev','10:00','Devolução do carro na Sixt','Fotografar o carro antes de entregar','Sixt Calle de la Princesa 1, Madrid','r'],
  ['bar','','Barceló Torre de Madrid','Deixar as malas e pedir late check-out','Barceló Torre de Madrid, Plaza de España 18','r']]},
- {t:'Dia livre',m:'walking',p:[
- ['deb2','manhã','Templo de Debod','','Templo de Debod, Madrid',''],
+ {t:'Compras no centro',m:'walking',p:[
+ ['prec','11:00','Compras em Preciados e Sol','As rebajas costumam começar em 07/01. Levem o passaporte e peçam o tax free em cada loja.','Calle de Preciados, Madrid',''],
  ['juli','13:30','Almoço na Casa Julián de Tolosa','É o dia do chuletón. Mesa para 5, reservada pelo TheFork.','Casa Julián de Tolosa, Calle de la Cava Baja 18, 28005 Madrid','r'],
- ['cal','tarde','Gran Vía e Callao','Jantar perto do hotel','Plaza del Callao, Madrid','']]}]},
-{d:'11/01',sem:'segunda',cid:'mad',cena:'voo',tit:'Último dia e voo de volta',res:'Voo CA897 às 22:30',z:1,
+ ['cal','tarde','Compras na Gran Vía e Callao','Muitas lojas do centro abrem aos domingos. Dá para deixar as sacolas no hotel e jantar por perto.','Plaza del Callao, Madrid',''],
+ ['deb2','','Templo de Debod','Se quiserem uma pausa das lojas. Fica ao lado do hotel.','Templo de Debod, Madrid','o']]}]},
+{d:'11/01',sem:'segunda',cid:'mad',cena:'voo',tit:'Últimas compras e voo de volta',res:'Voo CA897 às 22:30',z:1,
  sab:'Vocês cruzaram dois países e cerca de 1.800 km de estrada. Escolham juntos a melhor foto antes de embarcar.',
  seg:[{m:'walking',p:[
- ['pr','11:00','Palácio Real por dentro','Sugestão para este dia, se os ingressos forem comprados','Palacio Real de Madrid','t'],
+ ['pr','11:00','Palácio Real por dentro','Só se comprarem os ingressos. Se não, a manhã também fica para as compras.','Palacio Real de Madrid','to'],
  ['out','12:00','Check-out no Barceló','Ou no late check-out. Malas guardadas no hotel.','Barceló Torre de Madrid, Plaza de España 18',''],
- ['desp','almoço','Almoço de despedida e compras','Gran Vía e Callao','Plaza del Callao, Madrid',''],
- ['aer','18:30','Saída para o aeroporto','Terminal 1. Há greve marcada em Barajas: não sair mais tarde.','Aeropuerto Madrid Barajas Terminal 1','x'],
+ ['desp','almoço','Almoço de despedida','Gran Vía e Callao','Plaza del Callao, Madrid',''],
+ ['ser2','tarde','Últimas compras na Calle de Serrano','Lojas do bairro de Salamanca. Ou voltem à Gran Vía, mais perto do hotel.','Calle de Serrano, Madrid','o'],
+ ['fmal','17:00','Fechar as malas no hotel','Compras com tax free por cima, fáceis de mostrar. Notas, formulários e passaportes na mão.','Barceló Torre de Madrid, Plaza de España 18',''],
+ ['aer','18:00','Saída para o aeroporto','Terminal 1. Meia hora mais cedo por causa do tax free, e há greve marcada em Barajas.','Aeropuerto Madrid Barajas Terminal 1','x'],
+ ['taxf','19:00','Tax free, antes de despachar as malas','Terminal 1, 1º piso, na área de check-in. Totens DIVA e balcão de selagem, das 7h às 22h.','','x'],
  ['vol','22:30','Voo CA897 para São Paulo','Chegada a Guarulhos às 05:30 do dia 12','','x']]}]}
 ];
 const CID={mad:'Madri',avi:'Ávila',sal:'Salamanca',por:'Porto',coi:'Coimbra',fat:'Fátima',obi:'Óbidos',lis:'Lisboa',evo:'Évora',tol:'Toledo'};
@@ -296,7 +300,9 @@ por:{v:'Cerca de € 2,40 por viagem',p:['Vale por 1h15, com baldeação. Encost
 lis:{v:'€ 1,99 por viagem em janeiro',p:['Aceita Visa e Mastercard. Encoste na entrada e na saída, sempre com o mesmo cartão.','A estação do hotel é Restauradores, na linha azul. A do Rossio, na linha verde, fica perto.','<b>Os elétricos 15 e 28 são à parte:</b> € 3,50 por viagem, pagos com cartão dentro do bonde.'],h:['Ir para o hotel','BessaHotel Liberdade, Avenida da Liberdade 29, Lisboa'],c:1,s:'https://www.metrolisboa.pt/'}};
 // Lembretes de ligação: de/ate = dias em que o aviso aparece
 const LEMB=[{id:'fialho',de:'03/01',ate:'07/01',tit:'Ligar para reservar o Fialho',nota:'Restaurante em Évora, sexta 08/01, mesa para 5. Ligue a partir das 11h de Portugal. O roteiro prevê almoço às 13:00. Telefone: +351 266 703 079.',feito:'Fialho reservado, sexta 08/01',ok:'Já reservei',tel:'+351266703079'},
- {id:'julian',de:'08/01',ate:'09/01',tit:'Casa Julián no domingo: vamos mesmo?',nota:'Almoço do chuletón em Madri, domingo 10/01 às 13:30, mesa para 5. Combinem no grupo e decidam até sábado à noite.',feito:'Casa Julián no domingo: decidido',ok:'Já decidimos'}];
+ {id:'julian',de:'08/01',ate:'09/01',tit:'Casa Julián no domingo: vamos mesmo?',nota:'Almoço do chuletón em Madri, domingo 10/01 às 13:30, mesa para 5. Combinem no grupo e decidam até sábado à noite.',feito:'Casa Julián no domingo: decidido',ok:'Já decidimos'},
+ {id:'taxloja',de:'29/12',ate:'10/01',tit:'Tax free: peçam em cada loja',nota:'Quem mora fora da União Europeia recebe parte do imposto de volta. Mostrem o passaporte ao pagar e peçam o formulário de tax free, que na Espanha se chama DER ou DIVA. Na Espanha não há valor mínimo. Em Portugal, a nota precisa ter pelo menos 50 euros sem o imposto. Guardem tudo sem usar até sair da Europa.',feito:'Tax free nas lojas: entendido',ok:'Entendi'},
+ {id:'taxaero',de:'10/01',ate:'11/01',tit:'Tax free no aeroporto: antes das malas',nota:'Segunda 11/01, no Terminal 1 de Barajas. Primeiro validem os formulários, só depois despachem as malas. Tenham à mão produtos, notas, formulários, passaporte e cartão de embarque. Os da Espanha vão no totem DIVA: visto verde, tudo certo. Os de Portugal vão no balcão de selagem. Reservem 3 horas antes do voo.',feito:'Tax free validado no aeroporto',ok:'Tudo validado'}];
 
 // Ilustrações em SVG, 400 x 260. O céu muda com a hora do celular.
 const CEU={dia:['#2f6fe8','#bfe1ff','#fff6c9','#7fa6e8'],tarde:['#3b3fb8','#ff9d7a','#ffd21f','#7a62b8'],noite:['#0a1450','#3a50c0','#f4f1ff','#1f2f86']};
